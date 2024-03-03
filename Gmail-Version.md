@@ -13,4 +13,8 @@
    making an app password requires 2fa to be enabled, create and app password with any name and copy the password "spaces included"
 
 
-   more coming soon...
+   
+
+https://github.com/NullPounce/pounce-keys/assets/28081004/83ebaf58-1ab3-4c4d-a1c0-645d6d3f9f14
+
+name it whatever you want and copy the password "spaces included"
